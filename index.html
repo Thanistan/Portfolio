@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thanistan - Professional Portfolio - Showcasing my work and skills">
+    <title>Thanistan | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Thanistan</a>
+                </div>
+                <div class="nav-menu-wrapper">
+                    <ul class="nav-menu" id="nav-menu">
+                        <li><a href="index.html" class="nav-link active">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="skills.html" class="nav-link">Skills</a></li>
+                        <li><a href="projects.html" class="nav-link">Projects</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Thanistan</h1>
+                <h2 class="hero-title">Full Stack Developer</h2>
+                <p class="hero-description">I create beautiful, functional, and user-centered digital experiences.</p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">View My Work</a>
+                    <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="images/thanistan-photo.jpg" alt="Thanistan" class="profile-photo">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                    <div class="floating-shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Quick About Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-preview-content">
+                <div class="about-preview-image">
+                    <img src="images/thanistan-photo.jpg" alt="Thanistan" class="preview-photo">
+                </div>
+                <div class="about-preview-text">
+                    <h2>Welcome to My Portfolio</h2>
+                    <p>I'm a passionate developer with a love for creating innovative solutions and beautiful user experiences. With expertise in modern web technologies, I bring ideas to life through clean code and thoughtful design.</p>
+                    <a href="about.html" class="btn btn-primary">Learn More About Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Skills Preview -->
+    <section class="skills-preview">
+        <div class="container">
+            <h2 class="section-title">My Expertise</h2>
+            <div class="skills-preview-grid">
+                <div class="skill-preview-card">
+                    <h3>Frontend Development</h3>
+                    <p>Creating responsive and interactive user interfaces</p>
+                </div>
+                <div class="skill-preview-card">
+                    <h3>Backend Development</h3>
+                    <p>Building robust and scalable server-side applications</p>
+                </div>
+                <div class="skill-preview-card">
+                    <h3>Full Stack Solutions</h3>
+                    <p>End-to-end development from concept to deployment</p>
+                </div>
+            </div>
+            <div class="text-center" style="text-align: center; margin-top: 2rem;">
+                <a href="skills.html" class="btn btn-secondary">View All Skills</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="projects-preview">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-preview-grid">
+                <div class="project-preview-card">
+                    <div class="project-preview-image"></div>
+                    <div class="project-preview-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack e-commerce solution with payment integration.</p>
+                        <a href="projects.html" class="project-preview-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="project-preview-card">
+                    <div class="project-preview-image"></div>
+                    <div class="project-preview-info">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management application with real-time updates.</p>
+                        <a href="projects.html" class="project-preview-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="text-align: center; margin-top: 2rem;">
+                <a href="projects.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Thanistan. All rights reserved.</p>
+            <p class="footer-note">Designed & Developed with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
